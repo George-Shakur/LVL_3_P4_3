@@ -19,7 +19,8 @@ namespace LVL_3_P4_3
         {
             InitializeComponent();
         }
-        private void research_Click(object sender, EventArgs e)
+
+        private void SHOWALL_Load(object sender, EventArgs e)
         {
             m_showall = new Insert();
             listView1.View = View.Details;

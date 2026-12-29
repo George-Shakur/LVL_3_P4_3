@@ -48,7 +48,7 @@ namespace LVL_3_P4_3.CREATE_SQL
         {
             conn.Close();
         }
-        private static void d(string Server_Name , string db_)
+        public static void d(string Server_Name , string db_)
         {
             new_Db = @"Server= .\" + Server_Name + " ;Database= " + db_ + " ;User Id= sa ;Password= 123;";
             conn = new SqlConnection(new_Db);

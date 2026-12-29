@@ -6,8 +6,8 @@ using System.Drawing;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
-using System.Windows.Forms;
 using System.Data.SqlClient;
+using System.Windows.Forms;
 using LVL_3_P4_3.CREATE_SQL;
 
 namespace LVL_3_P4_3
@@ -63,8 +63,7 @@ namespace LVL_3_P4_3
         }
         private void defult_db_se_Click(object sender, EventArgs e)
         {
-            CREATE_DATABASE.new_Db = @"Server= .\MXM;Database= LVL_3_P4_3_Telephone_Directory ;User Id= sa ;Password= 123;";
-            CREATE_DATABASE.conn = new SqlConnection(CREATE_DATABASE.new_Db);
+            CREATE_DATABASE.d("MXM" , "LVL_3_P4_3_Telephone_Directory");
             MessageBox.Show("تم الاتصال ع سيرفر MXM \n وقاعدة البيانات LVL_3_P4_3_Telephone_Directory ", "Welcome", MessageBoxButtons.OKCancel, MessageBoxIcon.Information);
         }
         private void Exit_Click(object sender, EventArgs e)
